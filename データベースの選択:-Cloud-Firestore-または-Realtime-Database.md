@@ -1,0 +1,1 @@
+[データベースの選択: Cloud Firestore または Realtime Database](https://firebase.google.com/docs/firestore/rtdb-vs-firestore?hl=ja)
