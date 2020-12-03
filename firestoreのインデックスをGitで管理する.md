@@ -10,7 +10,7 @@
 ![createIndex3](https://github.com/N-ei/ftp-booster/wiki/images/createIndex3.png)
 
 コンソールから次のコマンドを実行すると、<br>
-src側にfirestoreのルールが更新される。<br>
+gitのsrc（firestore.indexes.json）にfirestoreに記載されているルールが更新される。<br>
 ```
 firebase firestore:indexes > firestore.indexes.json
 ```
